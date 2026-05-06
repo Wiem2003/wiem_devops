@@ -55,12 +55,12 @@ spring:
 
         # Auth, utilisateurs, OAuth, login form, fichiers uploadés (avatars, etc.)
         - id: user-service
-          uri: lb://user-service
+          uri: lb://USER-SERVICE
           predicates:
             - Path=/api/auth/**,/api/users/**,/api/me/**,/api/admin/**,/api/app-pin/**,/api/webauthn/**,/oauth2/**,/login/oauth2/**,/login/**,/logout/**,/uploads/**
 
         - id: job-service
-          uri: lb://job-service
+          uri: lb://JOB-SERVICE
           predicates:
             - Path=/api/jobs/**,/api/ratings/**,/api/saved-jobs/**,/api/cv-profiles/**,/api/cv-profile/**
 
